@@ -2,7 +2,7 @@
 title: Hidden shortcuts
 order: 130
 words: did you know, tips, tricks, double tap, long press, hold, swipe, gestures
-needs: 0.4.207
+needs: 0.4.208
 ---
 
 # Hidden shortcuts
@@ -62,6 +62,12 @@ Things you can do that no button shows, from all topics.
 - Double-tap the floating **Chart size** button to fit the song to the page.
 
 [More about Chart size](chart-size.md)
+
+## Full screen
+
+- In full screen, tap the chart to show the title and the buttons, and tap it again to hide them at once.
+
+[More about Full screen](full-screen.md)
 
 ## Foot pedals
 

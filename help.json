@@ -188,6 +188,26 @@
 			"text": "## How do I make the text bigger or smaller?\n\nOpen a song and tap **−** or **+** beside the size in the toolbar, such as **18px**. This is for this song, and only for you.\n\n> Did you know: Put two fingers on the chart and move them apart to enlarge it.\n\n## How do I fit the whole song on one page?\n\n1. Open the song and tap the magnifying glass that floats over the chart. Its name is **Chart size**.\n2. Tap **Fit**.\n\nIf the song is too long, Songbook says so, because the text would be too small to read.\n\n![The Chart size window with Fit, Reset and Fit all songs in this set](../pictures/chart-size.png)\n\n> Did you know: Double-tap the size in the toolbar, such as 18px, and the song fits the page.\n\n> Did you know: Double-tap the floating **Chart size** button to fit the song to the page.\n\n## How do I fit all songs of a setlist?\n\n1. Open a song of the setlist.\n2. Tap the floating **Chart size** button.\n3. Turn on **Fit all songs in this set**.\n\n## How do I go back to the normal size?\n\nTap the floating **Chart size** button, then **Reset**.\n\n## How do I change the size for all songs?\n\n1. Tap **⋯** at the top, then **Settings**.\n2. Under **Default chart text size**, tap **−** or **+**.\n\n**All my devices** is for everywhere you use Songbook. **This device only** is for a tablet, for example, that needs larger text than your phone. Songs that have a size of their own keep it.\n\n## The toolbar has no size. Where is it?\n\nThe toolbar can be wider than your screen: slide it to the left. Or tap **Aa**, where **Chart size** is too.\n"
 		},
 		{
+			"id": "full-screen",
+			"title": "Full screen",
+			"order": 100,
+			"words": [
+				"fullscreen",
+				"whole screen",
+				"hide",
+				"toolbar gone",
+				"buttons gone",
+				"controls",
+				"more room",
+				"exit",
+				"leave",
+				"close"
+			],
+			"needs": "0.4.208",
+			"show": "full-screen",
+			"text": "## How do I see only the chart?\n\n1. Open a song and tap **⋯** at the top.\n2. Tap **Full screen**.\n\nThe title and the buttons stay for about three seconds and then fade away.\n\n## Where are the buttons?\n\nTap the chart once, away from its edges. The title, the toolbar and the floating buttons lie over the chart, in their usual places. They fade away when you do not use them.\n\n> Did you know: In full screen, tap the chart to show the title and the buttons, and tap it again to hide them at once.\n\n![The top of a chart in full screen after a tap, with the title and the toolbar over it](../pictures/full-screen.png)\n\n## How do I leave full screen?\n\n1. Tap the chart, so that the buttons show.\n2. Tap **Exit full screen**, the four corners that point inward, beside **⋯** at the top.\n\n## How do I get to the next song?\n\nSwipe the chart to the left. Swipe to the right to go back. You stay in full screen, and the buttons stay hidden.\n\n## Why do the floating buttons not go away?\n\nSomething is running: the metronome, auto-scroll or a recording. The buttons stay, so that you can stop it with one tap. They fade away after you stop it.\n\nIf you turned the floating buttons off in full screen, only a button to stop it stays.\n\n## Can I keep the title and the toolbar in full screen?\n\n1. Tap **⋯** at the top, then **Settings**.\n2. Tap **Toolbar**.\n3. Under **Hide toolbar**, tap **Never**.\n\n## Can I have full screen without the floating buttons?\n\n1. Tap **⋯** at the top, then **Settings**.\n2. Tap **Floating controls**.\n3. Turn off **Show in full screen**.\n"
+		},
+		{
 			"id": "pedals",
 			"title": "Foot pedals",
 			"order": 110,
@@ -243,9 +263,9 @@
 				"swipe",
 				"gestures"
 			],
-			"needs": "0.4.207",
+			"needs": "0.4.208",
 			"show": "",
-			"text": "Things you can do that no button shows, from all topics.\n\n## Getting started\n\n- Swipe the chart to the left for the next song in the setlist, and to the right for the one before. If the chart is split into pages side by side, the swipe turns the pages first.\n- If you can edit songs, tap the title of an open song to change it. This is for the whole band.\n- If you can edit songs, swipe one on the home screen to the right to open it with its details, or to the left for **Move to Trash**.\n\n[More about Getting started](getting-started.md)\n\n## Setlists\n\n- On a computer, press / while the list of a setlist is open to find a song in it.\n- If you can edit setlists, hold a song anywhere on its row in the list and drag it. There is no handle to look for.\n- If you can edit setlists, swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.\n- If you can edit setlists, double-tap the title of a break on the screen to change it.\n- If you can edit setlists, swipe one on the home screen to the right to change its details, or to the left for **Move to Trash**.\n- With a setlist open, pull the bar at the top down and let go. The newest version loads.\n\n[More about Setlists](setlists.md)\n\n## Key and capo\n\n- Below the toolbar there can be a line with the capo, the tempo and the length. Tap it to see all the details of the song.\n\n[More about Key and capo](key-capo.md)\n\n## Metronome\n\n- Hold the **Metronome** button in the toolbar for a moment, and the window opens at once.\n- The big number in the Metronome window is a button too. Tap it to the beat, just like **Tap tempo**.\n\n[More about Metronome](metronome.md)\n\n## Auto-scroll\n\n- Hold the **Auto-scroll** button for a moment to change the speed.\n- Double-tap the speed number to go back to 1×.\n\n[More about Auto-scroll](auto-scroll.md)\n\n## Notes and drawings\n\n- Tap a note that lies over the chart to make it go away. A swipe on it goes to the next song, as on the chart.\n- While you draw, a keyboard can change the tool: P for the pen, H for the highlighter and T for text.\n\n[More about Notes and drawings](notes-drawings.md)\n\n## Chart size\n\n- Put two fingers on the chart and move them apart to enlarge it.\n- Double-tap the size in the toolbar, such as 18px, and the song fits the page.\n- Double-tap the floating **Chart size** button to fit the song to the page.\n\n[More about Chart size](chart-size.md)\n\n## Foot pedals\n\n- The arrow keys, Page Up, Page Down and Space of any keyboard turn the pages of a chart, also without a pedal.\n\n[More about Foot pedals](pedals.md)\n\n## Settings\n\n- In the settings for the toolbar and the floating buttons, hold a row and drag it to change the order.\n- When **Tap chart edges to turn** is on, tap the right edge of the chart for the next song in a setlist, and the left edge for the one before.\n\n[More about Settings](settings.md)\n"
+			"text": "Things you can do that no button shows, from all topics.\n\n## Getting started\n\n- Swipe the chart to the left for the next song in the setlist, and to the right for the one before. If the chart is split into pages side by side, the swipe turns the pages first.\n- If you can edit songs, tap the title of an open song to change it. This is for the whole band.\n- If you can edit songs, swipe one on the home screen to the right to open it with its details, or to the left for **Move to Trash**.\n\n[More about Getting started](getting-started.md)\n\n## Setlists\n\n- On a computer, press / while the list of a setlist is open to find a song in it.\n- If you can edit setlists, hold a song anywhere on its row in the list and drag it. There is no handle to look for.\n- If you can edit setlists, swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.\n- If you can edit setlists, double-tap the title of a break on the screen to change it.\n- If you can edit setlists, swipe one on the home screen to the right to change its details, or to the left for **Move to Trash**.\n- With a setlist open, pull the bar at the top down and let go. The newest version loads.\n\n[More about Setlists](setlists.md)\n\n## Key and capo\n\n- Below the toolbar there can be a line with the capo, the tempo and the length. Tap it to see all the details of the song.\n\n[More about Key and capo](key-capo.md)\n\n## Metronome\n\n- Hold the **Metronome** button in the toolbar for a moment, and the window opens at once.\n- The big number in the Metronome window is a button too. Tap it to the beat, just like **Tap tempo**.\n\n[More about Metronome](metronome.md)\n\n## Auto-scroll\n\n- Hold the **Auto-scroll** button for a moment to change the speed.\n- Double-tap the speed number to go back to 1×.\n\n[More about Auto-scroll](auto-scroll.md)\n\n## Notes and drawings\n\n- Tap a note that lies over the chart to make it go away. A swipe on it goes to the next song, as on the chart.\n- While you draw, a keyboard can change the tool: P for the pen, H for the highlighter and T for text.\n\n[More about Notes and drawings](notes-drawings.md)\n\n## Chart size\n\n- Put two fingers on the chart and move them apart to enlarge it.\n- Double-tap the size in the toolbar, such as 18px, and the song fits the page.\n- Double-tap the floating **Chart size** button to fit the song to the page.\n\n[More about Chart size](chart-size.md)\n\n## Full screen\n\n- In full screen, tap the chart to show the title and the buttons, and tap it again to hide them at once.\n\n[More about Full screen](full-screen.md)\n\n## Foot pedals\n\n- The arrow keys, Page Up, Page Down and Space of any keyboard turn the pages of a chart, also without a pedal.\n\n[More about Foot pedals](pedals.md)\n\n## Settings\n\n- In the settings for the toolbar and the floating buttons, hold a row and drag it to change the order.\n- When **Tap chart edges to turn** is on, tap the right edge of the chart for the next song in a setlist, and the left edge for the one before.\n\n[More about Settings](settings.md)\n"
 		}
 	],
 	"tips": [
@@ -326,6 +346,10 @@
 			"text": "Double-tap the floating **Chart size** button to fit the song to the page."
 		},
 		{
+			"topic": "full-screen",
+			"text": "In full screen, tap the chart to show the title and the buttons, and tap it again to hide them at once."
+		},
+		{
 			"topic": "pedals",
 			"text": "The arrow keys, Page Up, Page Down and Space of any keyboard turn the pages of a chart, also without a pedal."
 		},
@@ -350,6 +374,12 @@
 			"bytes": 117609,
 			"width": 780,
 			"height": 1488
+		},
+		"full-screen.png": {
+			"sha256": "7f449fc4fa7d7b953e38361e6b3ce65c537d3b6f51385d84b0938c27104c6ae8",
+			"bytes": 56290,
+			"width": 780,
+			"height": 640
 		},
 		"home-screen.png": {
 			"sha256": "832c0784af4b987313871c79fef2927fe316cd31d42355c7b34e47da78b84323",
