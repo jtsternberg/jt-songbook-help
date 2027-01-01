@@ -13,7 +13,7 @@ show: full-screen
 1. Open a song and tap **⋯** at the top.
 2. Tap **Full screen**.
 
-The title and the buttons stay for a few seconds and then fade away.
+The title and the buttons fade away, and only the chart stays.
 
 ## Where are the buttons?
 
