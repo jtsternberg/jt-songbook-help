@@ -12,7 +12,7 @@ Recordings need a connection.
 
 ## How do I play the recording of a song?
 
-Open the song and tap **Play** in the toolbar. The player shows at the bottom, and the chart stays on the screen.
+Open the song and tap **Play** in the toolbar, the triangle. The player shows at the bottom, and the chart stays on the screen.
 
 If Songbook has no recording of its own for the song, **Play** can open it in another app, or show where you can listen.
 

@@ -38,7 +38,7 @@ Open the list, tap the magnifying glass at the top, and type a part of the title
 
 Hold a song in the list until it lifts, then drag it to its place. Or tap **⋯** beside the song, then **Move up** or **Move down**.
 
-> Did you know: In the list of a setlist, hold a song anywhere on its row and drag it. There is no handle to look for.
+> Did you know: If you can edit setlists, hold a song anywhere on its row in the list and drag it. There is no handle to look for.
 
 ## How do I remove a song from the setlist?
 
@@ -48,7 +48,7 @@ Hold a song in the list until it lifts, then drag it to its place. Or tap **⋯*
 
 The song stays in your library.
 
-> Did you know: Swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.
+> Did you know: If you can edit setlists, swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.
 
 ## How do I add a break or a heading?
 
@@ -57,13 +57,13 @@ The song stays in your library.
 3. Type the title. For a break of 15 minutes, type 15:00 as the duration.
 4. Tap **Save**.
 
-> Did you know: When a break is on the screen, double-tap its title to change it.
+> Did you know: If you can edit setlists, double-tap the title of a break on the screen to change it.
 
 ## How do I change the title, the date or the notes?
 
 Open the list and tap the title at the top. Change what you need and tap **Save**.
 
-> Did you know: On the home screen, swipe a setlist to the right to change its details, or to the left for **Move to Trash**.
+> Did you know: If you can edit setlists, swipe one on the home screen to the right to change its details, or to the left for **Move to Trash**.
 
 ## How do I see what somebody else just changed?
 

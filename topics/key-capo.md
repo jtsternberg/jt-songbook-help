@@ -15,7 +15,7 @@ show: key-capo
 3. Tap the key you want. The chart behind the window changes at once.
 4. Tap **Save**.
 
-Nobody else sees your change. If you cannot edit songs in your band, there is no **Just me** to tap: your key is always only for you.
+Nobody else sees your change. You see only the choices you may use. If there is no choice at all, your key is only for you, and you can go on to step 3.
 
 ![The key window with Just me, the keys and the capo](../pictures/key-window.png)
 

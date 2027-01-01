@@ -53,9 +53,10 @@ In a setlist, tap **Next** at the bottom. The arrow at the left goes back.
 1. On the home screen, tap **+**, then **New song**.
 2. Type the title, the artist and the key.
 3. Paste the chords and lyrics. Choose **Chords above lyrics** or **ChordPro**, the way your text is written.
-4. Tap **Create song**.
+4. Set **Status** to **Published**. A draft is not there when you add songs to a setlist.
+5. Tap **Create song**.
 
-If there is no **+**, only editors can add songs in your band.
+If there is no **New song**, only editors can add songs in your band.
 
 ## How do I change a song?
 
@@ -63,4 +64,4 @@ Open the song and tap **⋯** at the top. **Edit chart** is for the chords and l
 
 > Did you know: If you can edit songs, tap the title of an open song to change it. This is for the whole band.
 
-> Did you know: On the home screen, swipe a song to the right to open it with its details, or to the left for **Move to Trash**.
+> Did you know: If you can edit songs, swipe one on the home screen to the right to open it with its details, or to the left for **Move to Trash**.

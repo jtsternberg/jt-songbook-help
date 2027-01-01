@@ -10,7 +10,7 @@ show: notes-drawings
 
 ## How do I write a note on a song?
 
-1. Open the song and tap **Edit notes** in the toolbar. You may have to slide the toolbar to the left to see it.
+1. Open the song and tap **Edit notes** in the toolbar, the sheet of paper. You may have to slide the toolbar to the left to see it.
 2. Choose who sees the note: **This set**, **This song** or **Only me**.
 3. Type the note.
 4. Tap **Save**.
@@ -23,7 +23,7 @@ show: notes-drawings
 - **This song**: everyone, in each setlist that has the song.
 - **Only me**: nobody but you.
 
-If you cannot edit songs in your band, your notes are always only for you.
+You see only the choices you may use. If there is no choice at all, your notes are only for you.
 
 ## Can a note lie over the chart?
 
@@ -33,7 +33,7 @@ Yes. In the Notes window, choose **Overlay** under **Show**. Choose **Inline** t
 
 ## How do I draw on a chart?
 
-1. Open the song and tap **Annotate** in the toolbar.
+1. Open the song and tap **Annotate** in the toolbar, the pencil.
 2. Tap **Pen** or **Highlighter**, and draw with your finger.
 3. Tap the button with the color to change the color or the thickness.
 4. Tap **Save**.

@@ -24,7 +24,7 @@ Look before you go. Open **Install and use offline**. If your copy is old, the f
 
 ## What works without a connection?
 
-You can open the setlists and charts you downloaded. You can also change the key, draw, and write the notes of a setlist. Songbook sends these changes later.
+You can open the setlists and charts you downloaded. You can also change the key and draw. If you can edit setlists, you can write notes for **This set** too. Songbook sends these changes later.
 
 These need a connection:
 

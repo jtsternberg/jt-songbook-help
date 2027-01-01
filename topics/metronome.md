@@ -10,7 +10,7 @@ show: metronome
 
 ## How do I start and stop the metronome?
 
-Open a song and tap **Metronome** in the toolbar. Tap it again to stop. The button flashes on each beat, and bigger on the first beat of a bar.
+Open a song and tap **Metronome** in the toolbar, two legs with an arch. The tempo is beside it. Tap it again to stop. The button flashes on each beat, and bigger on the first beat of a bar.
 
 If the song has no tempo yet, the same tap opens the Metronome window, where you can set one.
 

@@ -13,17 +13,17 @@ Things you can do that no button shows, from all topics.
 
 - Swipe the chart to the left for the next song in the setlist, and to the right for the one before. If the chart is split into pages side by side, the swipe turns the pages first.
 - If you can edit songs, tap the title of an open song to change it. This is for the whole band.
-- On the home screen, swipe a song to the right to open it with its details, or to the left for **Move to Trash**.
+- If you can edit songs, swipe one on the home screen to the right to open it with its details, or to the left for **Move to Trash**.
 
 [More about Getting started](getting-started.md)
 
 ## Setlists
 
 - On a computer, press / while the list of a setlist is open to find a song in it.
-- In the list of a setlist, hold a song anywhere on its row and drag it. There is no handle to look for.
-- Swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.
-- When a break is on the screen, double-tap its title to change it.
-- On the home screen, swipe a setlist to the right to change its details, or to the left for **Move to Trash**.
+- If you can edit setlists, hold a song anywhere on its row in the list and drag it. There is no handle to look for.
+- If you can edit setlists, swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.
+- If you can edit setlists, double-tap the title of a break on the screen to change it.
+- If you can edit setlists, swipe one on the home screen to the right to change its details, or to the left for **Move to Trash**.
 - With a setlist open, pull the bar at the top down and let go. The newest version loads.
 
 [More about Setlists](setlists.md)

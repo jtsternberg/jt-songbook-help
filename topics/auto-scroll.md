@@ -10,7 +10,7 @@ show: auto-scroll
 
 ## How do I make the chart scroll by itself?
 
-Open a song and tap **Auto-scroll** in the toolbar. Tap it again to pause, and once more to go on.
+Open a song and tap **Auto-scroll** in the toolbar, the stopwatch. Tap it again to pause, and once more to go on.
 
 ## Why does it not scroll?
 
@@ -35,7 +35,12 @@ It can also wait a moment before it starts. Look at **Autoscroll delay** in **Se
 4. Tap **−** or **+** until the time is right.
 5. Tap **Save**.
 
-Only editors have **Edit song** in some bands.
+If **Edit song** is not there, you can still set the time for yourself:
+
+1. On the home screen, tap **Songs** and open the song.
+2. Tap the line below the toolbar with the capo, the tempo and the length.
+3. Tap **Auto-scroll** and change the time.
+4. Tap **Save**.
 
 ## How do I set the time for songs that have none?
 
