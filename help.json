@@ -1,0 +1,107 @@
+{
+	"format": 1,
+	"topics": [
+		{
+			"id": "setlists",
+			"title": "Setlists",
+			"order": 20,
+			"words": [
+				"set",
+				"set list",
+				"gig",
+				"show",
+				"running order",
+				"add song",
+				"remove song",
+				"break",
+				"copy",
+				"duplicate"
+			],
+			"needs": "0.4.207",
+			"show": "setlists",
+			"text": "In some bands only editors can change setlists. Then you can open them and play from them, but the buttons to add, move and remove are not there. Changing a setlist needs a connection.\n\n## How do I make a setlist?\n\n1. On the home screen, tap **+**.\n2. Tap **New setlist**.\n3. Type a title and choose the date.\n4. Tap **Create setlist**.\n\nThe new setlist opens. Tap **Add songs** to choose its first songs. To start from an old setlist, tap **Copy from setlist** before you create it.\n\n## How do I add songs?\n\n1. Open the setlist and tap the **‹** arrow at the top left. The list of songs opens.\n2. Tap **⋯** at the top of the list, then **Add songs**.\n3. Tap each song you want.\n4. Tap the yellow button at the bottom, such as **Add 2 songs**.\n\n![The list of a setlist, with three songs and a Break](../pictures/setlist-songs.png)\n\n## How do I change the order?\n\nHold a song in the list until it lifts, then drag it to its place. Or tap **⋯** beside the song, then **Move up** or **Move down**.\n\n> Did you know: In the list of a setlist, hold a song anywhere on its row and drag it. There is no handle to look for.\n\n## How do I remove a song from the setlist?\n\n1. Open the list and tap **⋯** beside the song.\n2. Tap **Remove from setlist**.\n3. Tap **Remove from setlist** again.\n\nThe song stays in your library.\n\n> Did you know: Swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.\n\n## How do I add a break or a heading?\n\n1. Open the list and tap **⋯** at the top.\n2. Tap **Add non-song entry** for a break, or **Add heading** for a title such as \"Second half\".\n3. Type the title. For a break of 15 minutes, type 15:00 as the duration.\n4. Tap **Save**.\n\n> Did you know: When a break is on the screen, double-tap its title to change it.\n\n## How do I change the title, the date or the notes?\n\nOpen the list and tap the title at the top. Change what you need and tap **Save**.\n\n> Did you know: On the home screen, swipe a setlist to the right to change its details, or to the left for **Move to Trash**.\n\n## How do I see what somebody else just changed?\n\n> Did you know: With a setlist open, pull the bar at the top down and let go. The newest version loads.\n\n## How do I copy or delete a setlist?\n\n1. On the home screen, tap **⋯** beside the setlist.\n2. Tap **Duplicate setlist** or **Move to Trash**.\n"
+		},
+		{
+			"id": "metronome",
+			"title": "Metronome",
+			"order": 40,
+			"words": [
+				"click",
+				"beat",
+				"tempo",
+				"bpm",
+				"speed",
+				"tap tempo",
+				"count in",
+				"no sound",
+				"silent",
+				"mute"
+			],
+			"needs": "0.4.207",
+			"show": "metronome",
+			"text": "## How do I start and stop the metronome?\n\nOpen a song and tap **Metronome** in the toolbar. Tap it again to stop. The button flashes on each beat, and the first beat of a bar is the big white flash.\n\nIf the song has no tempo yet, the same tap opens the Metronome window, where you can set one.\n\n## How do I open the Metronome window?\n\n1. Open a song and tap **⋯** at the top.\n2. Tap **Metronome**.\n3. Tap **Tempo and sound**.\n\n> Did you know: Hold the **Metronome** button in the toolbar for a moment, and the window opens at once.\n\n![The Metronome window with the tempo, Tap tempo, Start, Sound and Stop automatically](../pictures/metronome-window.png)\n\n## How do I find the tempo by tapping?\n\n1. Open the Metronome window.\n2. Tap **Tap tempo** to the beat, a few times.\n3. Tap **Start** to hear it.\n\n> Did you know: The big number in the Metronome window is a button too. Tap it to the beat, just like **Tap tempo**.\n\n## How do I set an exact tempo?\n\nIn the Metronome window, tap **−** or **+**. To type the number, tap the pencil beside **Tap tempo**. It can be from 20 to 400.\n\n## How do I save the tempo with the song?\n\nAfter you change the number, the window says that it is not saved. Tap **Save**. This changes the tempo for everyone in the band, and you need a connection.\n\nIf there is no **Save**, only editors can change songs in your band. You can still play along at any tempo. It stays until you stop the metronome or change the song.\n\n## Why do I hear no click?\n\n1. Open the Metronome window and check that **Sound** is on.\n2. Turn up the volume of your phone.\n3. If the window says \"The sound does not play.\", tap **Retry**.\n\n## Does it work when my iPhone is in silent mode?\n\nYes. With **Sound** on, you hear the click in silent mode too.\n\n## Why does my music stop when the metronome starts?\n\nOn an iPhone, the click stops music from other apps. To keep that music, turn **Sound** off in the Metronome window. The button still flashes on the beat.\n\n## Can it stop by itself?\n\n1. Open the Metronome window.\n2. Tap **Stop automatically**.\n3. Choose **Bars** or **Minutes**, and how many.\n\nChoose **Never** to keep it going until you stop it.\n"
+		},
+		{
+			"id": "hidden-shortcuts",
+			"title": "Hidden shortcuts",
+			"order": 130,
+			"words": [
+				"did you know",
+				"tips",
+				"tricks",
+				"double tap",
+				"long press",
+				"hold",
+				"swipe",
+				"gestures"
+			],
+			"needs": "0.4.207",
+			"show": "",
+			"text": "Things you can do that no button shows, from all topics.\n\n## Setlists\n\n- In the list of a setlist, hold a song anywhere on its row and drag it. There is no handle to look for.\n- Swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once.\n- When a break is on the screen, double-tap its title to change it.\n- On the home screen, swipe a setlist to the right to change its details, or to the left for **Move to Trash**.\n- With a setlist open, pull the bar at the top down and let go. The newest version loads.\n\n[More about Setlists](setlists.md)\n\n## Metronome\n\n- Hold the **Metronome** button in the toolbar for a moment, and the window opens at once.\n- The big number in the Metronome window is a button too. Tap it to the beat, just like **Tap tempo**.\n\n[More about Metronome](metronome.md)\n"
+		}
+	],
+	"tips": [
+		{
+			"topic": "setlists",
+			"text": "In the list of a setlist, hold a song anywhere on its row and drag it. There is no handle to look for."
+		},
+		{
+			"topic": "setlists",
+			"text": "Swipe a song to the left in the list to remove it. A short swipe shows the button, and a long one removes the song at once."
+		},
+		{
+			"topic": "setlists",
+			"text": "When a break is on the screen, double-tap its title to change it."
+		},
+		{
+			"topic": "setlists",
+			"text": "On the home screen, swipe a setlist to the right to change its details, or to the left for **Move to Trash**."
+		},
+		{
+			"topic": "setlists",
+			"text": "With a setlist open, pull the bar at the top down and let go. The newest version loads."
+		},
+		{
+			"topic": "metronome",
+			"text": "Hold the **Metronome** button in the toolbar for a moment, and the window opens at once."
+		},
+		{
+			"topic": "metronome",
+			"text": "The big number in the Metronome window is a button too. Tap it to the beat, just like **Tap tempo**."
+		}
+	],
+	"pictures": {
+		"metronome-window.png": {
+			"sha256": "1e83bc95e791b309832abe899f8a1d237fe150e42747262ccdb3f8da4a057b1f",
+			"bytes": 34811,
+			"width": 780,
+			"height": 744
+		},
+		"setlist-songs.png": {
+			"sha256": "8ef9cc17abe542b85a8e830339ef2bf9f00fb817b7c3cdea159d7e3736c5e8b7",
+			"bytes": 53087,
+			"width": 780,
+			"height": 860
+		}
+	}
+}
