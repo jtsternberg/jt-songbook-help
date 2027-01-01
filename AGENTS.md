@@ -36,4 +36,4 @@ Run `node build.mjs` and commit what it writes. `node build.mjs --check` must sa
 
 ## After the merge
 
-Merging is not the last step. Whoever merges a topic then copies the topics to Google Drive, because the notebook that answers questions reads them there. The script and its instructions are in jt-songbook: see the section about help topics in its `CLAUDE.md`.
+Merging is not the last step. Whoever merges a topic then copies the topics to Google Drive, because the notebook that answers questions reads them there. The script is `scripts/copy-help-to-drive.mjs` in jt-songbook. Follow the section "The help topics in Google Drive" in its `CLAUDE.md`.

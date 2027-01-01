@@ -67,7 +67,7 @@ function checkLine( line, say ) {
 			}
 			return '';
 		} )
-		.replace( /\*\*[^*]+\*\*/g, '' );
+		.replace( /\*\*[^*]+\*\*/g, 'x' );
 	if ( /^\s|^[#>|+]|^-|[*_<`[\]]|^\d+[.)]\s|^---/.test( rest ) ) {
 		say( `Help cannot show this: ${ line }` );
 	}

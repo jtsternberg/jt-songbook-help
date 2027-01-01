@@ -28,6 +28,12 @@ The new setlist opens. Tap **Add songs** to choose its first songs. To start fro
 
 ![The list of a setlist, with three songs and a Break](../pictures/setlist-songs.png)
 
+## How do I find a song in a long setlist?
+
+Open the list, tap the magnifying glass at the top, and type a part of the title.
+
+> Did you know: On a computer, press / while the list of a setlist is open to find a song in it.
+
 ## How do I change the order?
 
 Hold a song in the list until it lifts, then drag it to its place. Or tap **⋯** beside the song, then **Move up** or **Move down**.
@@ -60,6 +66,8 @@ Open the list and tap the title at the top. Change what you need and tap **Save*
 > Did you know: On the home screen, swipe a setlist to the right to change its details, or to the left for **Move to Trash**.
 
 ## How do I see what somebody else just changed?
+
+Go back to the home screen and open the setlist again. Songbook then gets the newest version, if you have a connection.
 
 > Did you know: With a setlist open, pull the bar at the top down and let go. The newest version loads.
 
