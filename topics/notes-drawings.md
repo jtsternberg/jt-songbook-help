@@ -1,7 +1,7 @@
 ---
 title: Notes and drawings
 order: 60
-words: note, comment, annotate, annotation, draw, pen, highlighter, marker, text, erase, reminder, write on chart
+words: note, comment, annotate, annotation, draw, pen, highlighter, marker, text, erase, delete, remove, reminder, write on chart
 needs: 0.4.207
 show: notes-drawings
 ---
@@ -48,7 +48,7 @@ Yes. In the Notes window, choose **Overlay** under **Show**. Choose **Inline** t
 4. Tap **Save** in that window.
 5. Tap **Save** below the chart.
 
-## How do I remove something I drew?
+## How do I delete a drawing?
 
 1. Tap **Annotate** in the toolbar.
 2. Tap the eraser, then the mark.
