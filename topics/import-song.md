@@ -22,10 +22,12 @@ Nothing is saved before you tap **Create song**. If there is no **New song**, on
 ## How do I import a chart from a PDF?
 
 1. On the home screen, tap **+**, then **New song**, then **Import**.
-2. Tap **Choose a PDF**. Its chart appears in the text field.
+2. Tap **Choose a PDF**. Its chart appears in the text field below.
 3. Compare it with the PDF: tap **Show original**. On a phone, **Hide original** brings the text back.
 4. Tap **Import**, and look over what was filled in.
 5. Set **Status** to **Published**, and tap **Create song**.
+
+To read the PDF better, tap its page or **Enlarge**. **Whole page** makes it small again.
 
 Songbook reads the PDF on your device and sends it nowhere.
 
@@ -33,7 +35,11 @@ Songbook reads the PDF on your device and sends it nowhere.
 
 ## Why does it list some lines of my PDF?
 
-In these lines a chord may be over the wrong word. Tap a line to go to it, and correct it in the text.
+In these lines a chord may be over the wrong word.
+
+1. Tap a line in the list to go to it in the text.
+2. Tap **Show original**. On a phone, it opens large, at that line.
+3. Go back to the text and correct the line. It then leaves the list.
 
 ## My PDF has several songs. How do I import them?
 
@@ -45,10 +51,10 @@ If all songs stand in the text together and there is nothing to choose, delete t
 
 ## Why can it not read my PDF?
 
-- It is a picture, such as a scan. Songbook needs a PDF with text in it.
+- It is a picture, such as a scan, or only its chart is a picture. Copy or type the text of the chart and paste it.
 - It has a password.
 - It is too large. The limits are 20 MB and 40 pages.
-- Your tablet or browser is too old. You can still copy the chart and paste it.
+- Your tablet or browser is too old. You can still paste the text of a chart.
 
 The first PDF on a device needs a connection. Later ones work offline.
 
