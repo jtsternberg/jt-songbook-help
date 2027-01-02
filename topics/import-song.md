@@ -15,7 +15,7 @@ Songbook can read a chart that you copied from a page, a message or a document, 
 2. On the home screen, tap **+**, then **New song**.
 3. Tap **Import**, paste the chart and tap **Import**.
 4. Look over what was filled in. The line under **Import** says what was not found.
-5. Tap **Create song**.
+5. Set **Status** to **Published**, and tap **Create song**.
 
 Nothing is saved before you tap **Create song**. If there is no **New song**, only editors can add songs in your band.
 
