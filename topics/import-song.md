@@ -56,7 +56,7 @@ If all songs stand in the text together and there is nothing to choose, delete t
 - It is too large. The limits are 20 MB and 40 pages.
 - Your tablet or browser is too old. You can still paste the text of a chart.
 
-The first PDF on a device needs a connection. Later ones work offline.
+The first PDF on a device needs a connection, and so does **Create song**.
 
 ## Which charts can it read?
 
