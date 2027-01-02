@@ -35,7 +35,7 @@ Songbook reads the PDF on your device and sends it nowhere.
 
 ## Why does it list some lines of my PDF?
 
-In these lines a chord may be over the wrong word.
+In these lines a chord may be over the wrong word, or there is a letter that Songbook could not read. It shows as �.
 
 1. Tap a line in the list to go to it in the text.
 2. Tap **Show original**. On a phone, it opens large, at that line.
