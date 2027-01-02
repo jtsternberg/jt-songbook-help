@@ -145,11 +145,15 @@ const tips = topics.flatMap( ( { id, text } ) =>
 		.filter( ( line ) => TIP.test( line ) )
 		.map( ( line ) => ( { topic: id, text: line.replace( TIP, '' ) } ) )
 );
+// A topic without a tip does not decide who sees the shortcuts.
+const withTips = topics.filter( ( { id } ) =>
+	tips.some( ( { topic } ) => topic === id )
+);
 const shortcuts = `---
 title: Hidden shortcuts
 order: 130
 words: did you know, tips, tricks, double tap, long press, hold, swipe, gestures
-needs: ${ newest( topics.map( ( { needs } ) => needs || '0.0.0' ) ) }
+needs: ${ newest( withTips.map( ( { needs } ) => needs || '0.0.0' ) ) }
 ---
 
 # Hidden shortcuts
