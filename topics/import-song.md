@@ -1,13 +1,13 @@
 ---
 title: Import a song
 order: 15
-words: paste, copy, chart, chords, chordpro, website, link, url, new song, add song, capo
-needs: 0.4.211
+words: paste, copy, chart, chords, chordpro, website, link, url, pdf, file, scan, new song, add song, capo
+needs: 0.4.212
 ---
 
 # Import a song
 
-Songbook can read a chart that you copied from a page, a message or a document, and fill in New song for you.
+Songbook can read a chart that you copied from a page or a message, or the chart in a PDF, and fill in New song for you.
 
 ## How do I import a chart?
 
@@ -15,9 +15,42 @@ Songbook can read a chart that you copied from a page, a message or a document, 
 2. On the home screen, tap **+**, then **New song**.
 3. Tap **Import**, paste the chart and tap **Import**.
 4. Look over what was filled in. The line under **Import** says what was not found.
-5. Tap **Create song**.
+5. Set **Status** to **Published**, and tap **Create song**.
 
 Nothing is saved before you tap **Create song**. If there is no **New song**, only editors can add songs in your band.
+
+## How do I import a chart from a PDF?
+
+1. On the home screen, tap **+**, then **New song**, then **Import**.
+2. Tap **Choose a PDF**. Its chart appears in the text field.
+3. Compare it with the PDF: tap **Show original**. On a phone, **Hide original** brings the text back.
+4. Tap **Import**, and look over what was filled in.
+5. Set **Status** to **Published**, and tap **Create song**.
+
+Songbook reads the PDF on your device and sends it nowhere.
+
+![The window Import a chart after choosing a PDF, with one line to check](../pictures/import-pdf.png)
+
+## Why does it list some lines of my PDF?
+
+In these lines a chord may be over the wrong word. Tap a line to go to it, and correct it in the text.
+
+## My PDF has several songs. How do I import them?
+
+1. After **Choose a PDF**, choose one under **Song in this PDF**.
+2. Import it and create the song.
+3. Start again with **New song** and the same PDF for the next one.
+
+If all songs stand in the text together and there is nothing to choose, delete the others from the text before you tap **Import**.
+
+## Why can it not read my PDF?
+
+- It is a picture, such as a scan. Songbook needs a PDF with text in it.
+- It has a password.
+- It is too large. The limits are 20 MB and 40 pages.
+- Your tablet or browser is too old. You can still copy the chart and paste it.
+
+The first PDF on a device needs a connection. Later ones work offline.
 
 ## Which charts can it read?
 
