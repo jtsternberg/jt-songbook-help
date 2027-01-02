@@ -2,7 +2,7 @@
 title: Hidden shortcuts
 order: 130
 words: did you know, tips, tricks, double tap, long press, hold, swipe, gestures
-needs: 0.4.208
+needs: 0.4.211
 ---
 
 # Hidden shortcuts
