@@ -28,6 +28,8 @@ The new setlist opens. Tap **Add songs** to choose its first songs. To start fro
 
 ![The list of a setlist, with three songs and a Break](../pictures/setlist-songs.png)
 
+If a song is not in Songbook yet, tap **New song** in Add songs. Fill it in and tap **Create song**. It is then checked in the list, and the yellow button adds it with the others. This needs **Status** to be **Published**, and a published song needs a chart.
+
 ## How do I find a song in a long setlist?
 
 Open the list, tap the magnifying glass at the top, and type a part of the title.
